@@ -59,12 +59,6 @@ In practice, instead of having to place **Home Assistant** or a **Bluetooth** do
 
 <br>
 
-
-
-Each **Bluetooth Proxy** also includes a **reset button**.
-
-<br>
-
 I wrote this article on October 2, 2026, if anything is unclear or if you think something could be explained better, I would be happy to hear your feedback.
 
 
